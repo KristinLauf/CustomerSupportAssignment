@@ -1,0 +1,92 @@
+.ticket-table-wrapper { position: relative; }
+
+.ticket-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.ticket-table thead {
+  background: var(--color-bg);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.ticket-table th {
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ticket-table__th--checkbox { width: 40px; }
+
+.ticket-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+.ticket-row { position: relative; transition: background var(--transition-fast); }
+.ticket-row:hover { background: var(--color-row-hover); }
+.ticket-row--selected { background: var(--color-row-selected); }
+.ticket-row--selected:hover { background: var(--color-row-selected); }
+.ticket-row--processing { background: var(--color-row-processing); opacity: 0.7; }
+
+.ticket-row__id {
+  display: block;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  margin-bottom: 2px;
+}
+
+.ticket-row__subject { max-width: 300px; }
+.ticket-row__loader { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); }
+
+.ticket-table__spacer td {
+  padding: 0;
+  border: none;
+}
+
+/* Mobile card layout */
+.ticket-cards { display: none; }
+
+.ticket-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  margin-bottom: 8px;
+  position: relative;
+  transition: all var(--transition-fast);
+}
+
+.ticket-card--selected { background: var(--color-row-selected); border-color: var(--color-primary); }
+.ticket-card--processing { opacity: 0.7; }
+
+.ticket-card__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ticket-card__id { font-size: 11px; color: var(--color-text-secondary); }
+.ticket-card__subject { font-weight: 500; margin-bottom: 8px; }
+
+.ticket-card__meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 768px) {
+  .ticket-table { display: none; }
+  .ticket-cards { display: block; }
+}

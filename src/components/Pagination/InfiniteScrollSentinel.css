@@ -1,0 +1,10 @@
+.infinite-scroll-sentinel { padding: 16px; min-height: 1px; }
+
+.infinite-scroll-sentinel__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--color-text-secondary);
+  padding: 16px;
+}

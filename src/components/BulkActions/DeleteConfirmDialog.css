@@ -1,0 +1,3 @@
+.delete-confirm__message { margin-bottom: 8px; font-size: 14px; }
+.delete-confirm__warning { font-size: 13px; color: var(--color-text-secondary); margin-bottom: 16px; }
+.delete-confirm__actions { display: flex; gap: 8px; justify-content: flex-end; }

@@ -1,0 +1,57 @@
+.operation-results {
+  border: 1px solid;
+  border-radius: var(--radius-md);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.operation-results--success { border-color: var(--color-success); background: #d1e7dd; }
+.operation-results--warning { border-color: var(--color-warning); background: #fff3cd; }
+.operation-results--error { border-color: var(--color-danger); background: #f8d7da; }
+
+.operation-results__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+.operation-results__summary { font-size: 13px; font-weight: 500; }
+
+.operation-results__actions { display: flex; align-items: center; gap: 8px; }
+
+.operation-results__toggle {
+  background: none;
+  border: none;
+  font-size: 12px;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.operation-results__close {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: inherit;
+}
+
+.operation-results__details { padding: 0 16px 12px; }
+
+.operation-results__list { list-style: none; max-height: 200px; overflow-y: auto; }
+
+.operation-results__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 12px;
+}
+
+.operation-results__icon { font-weight: bold; }
+.operation-results__item--success .operation-results__icon { color: var(--color-success); }
+.operation-results__item--failed .operation-results__icon { color: var(--color-danger); }
+
+.operation-results__ticket-id { font-weight: 500; }
+.operation-results__error { color: var(--color-text-secondary); }

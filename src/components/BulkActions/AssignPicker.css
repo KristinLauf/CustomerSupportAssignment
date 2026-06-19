@@ -1,0 +1,51 @@
+.assign-picker__loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  padding: 24px;
+  color: var(--color-text-secondary);
+}
+
+.assign-picker__list {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+.assign-picker__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+  border: 2px solid transparent;
+}
+
+.assign-picker__item:hover { background: var(--color-bg); }
+.assign-picker__item--selected { background: var(--color-row-selected); }
+.assign-picker__item:focus-visible {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.assign-picker__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.assign-picker__info { display: flex; flex-direction: column; }
+.assign-picker__name { font-weight: 500; font-size: 14px; }
+.assign-picker__email { font-size: 12px; color: var(--color-text-secondary); }
+
+.assign-picker__actions { display: flex; gap: 8px; justify-content: flex-end; }
